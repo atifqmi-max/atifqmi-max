@@ -10,6 +10,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=atifqmi-max&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/atifqmi-max?label=Followers&style=social" alt="Followers" />
+<a href="https://lasharigamer.com/"><img src="https://img.shields.io/badge/Portfolio-lasharigamer.com-7c4dff?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://shoppanel-pos.pages.dev/"><img src="https://img.shields.io/badge/ShopPanel%20POS-Live%20Now-00c853?style=flat&logo=googlechrome&logoColor=white" alt="ShopPanel POS live" /></a>
 
 </div>
@@ -20,6 +21,7 @@
 
 I'm **Muhammad Atif**, also known as **LashariGamer** — a builder who turns ideas into live, working products. Right now I'm building **[ShopPanel POS](https://shoppanel-pos.pages.dev/)**, a multi-shop point-of-sale platform for shopkeepers, and I also work on panels, bots and automation tools.
 
+- 🌐 Portfolio: **[lasharigamer.com](https://lasharigamer.com/)** — Minecraft & VPS hosting and web development, based in Pakistan 🇵🇰
 - 🛒 Currently building: **ShopPanel POS** — multi-shop POS with staff roles, stock, udhaar (customer credit), cash counter, reports and cloud sync
 - 🧩 Interests: web apps, hosting panels, bots, automation and gaming
 - 🌱 Always learning: building faster, cleaner and more useful products
@@ -52,6 +54,7 @@ I'm **Muhammad Atif**, also known as **LashariGamer** — a builder who turns id
 
 | Project | What it is | Tech |
 | :--- | :--- | :--- |
+| 🌐 **[LashariGamer](https://lasharigamer.com/)** | Main portfolio — Minecraft & VPS hosting and web development services | Web · Hosting |
 | 🛒 **[ShopPanel POS](https://shoppanel-pos.pages.dev/)** | Multi-shop POS platform — shop registration, role-based staff, billing, stock, udhaar, cash counter, reports & cloud sync | JavaScript · Cloudflare |
 | 🖥️ **[lvm-panel](https://github.com/atifqmi-max/lvm-panel)** | Web panel project | HTML |
 | 🤖 **[vpsbot](https://github.com/atifqmi-max/vpsbot)** | Bot for VPS workflows | Python |
